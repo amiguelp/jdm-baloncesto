@@ -14,8 +14,10 @@ en esa página, en *Assets*, el archivo `jdm-baloncesto-vX.Y.Z.apk`.
 - **Avisos** cuando cambia la hora o el pabellón de un partido, cuando se anula o cuando hay resultado,
   y recordatorios la víspera y un rato antes de cada partido (en tu calendario o, si no lo usas, como notificación).
 - **Camisetas** con el color de cada equipo (el del acta del partido en cuanto la mesa lo apunta).
-- **Marcador en directo** durante el partido: tanteo, cuarto, tiempo, jugadas, puntos de cada jugador,
-  faltas (con aviso de jugadores con 4 o 5 faltas y de bonus) y tiros libres.
+- **Marcador en directo** durante el partido, como el de un pabellón: tanteo, cuarto, tiempo, faltas de equipo
+  (con el bonus) y parciales; además, jugadas, puntos de cada jugador y aviso de jugadores con 4 o 5 faltas.
+- **Marcador en la pantalla de bloqueo**: durante el partido, una notificación con el mismo marcador, que se pone
+  al día con la pantalla encendida (se quita con «Quitar» o en *Ajustes → Marcador en directo*).
 - **Retransmisión** del partido y grabación, cuando el Ayuntamiento lo emite (pabellón de Las Cruces).
 - **🎙️ Crónica** de cada partido poco después de terminar: para leer, escuchar con la voz del móvil y
   compartir por WhatsApp.
@@ -27,6 +29,10 @@ en esa página, en *Assets*, el archivo `jdm-baloncesto-vX.Y.Z.apk`.
 | Inicio | Resultados | Marcador en directo | Crónica | Clasificación |
 |---|---|---|---|---|
 | <img src="capturas/2_inicio.png" width="160"> | <img src="capturas/2b_resultados.png" width="160"> | <img src="capturas/12_marcador_directo.png" width="160"> | <img src="capturas/11_cronica.png" width="160"> | <img src="capturas/3_clasificacion.png" width="160"> |
+
+Marcador en la pantalla de bloqueo (desplegado y plegado):
+
+<img src="capturas/14_notificacion_marcador.png" width="380">
 
 ## Cómo instalarla
 
