@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "equipo": "BJC",
+ "categoria": "CADETE MASCULINO",
+ "fecha": "2026-12-19",
+ "local": "CD Lourdes Verde",
+ "visitante": "BJC",
+ "tanteoLocal": 31,
+ "tanteoVisitante": 78,
+ "texto": "El partido entre el CD Lourdes Verde y el BJC fue un encuentro muy desequilibrado desde el principio. En el primer cuarto, el BJC se adelantó con una ventaja de 6 puntos, ganando 15-9. Esta diferencia se incrementó significativamente en el segundo cuarto, donde el BJC anotó 21 puntos mientras que el CD Lourdes Verde solo logró 4, lo que dejó el marcador en 36-13.\n\nUno de los momentos clave del partido fue la impresionante racha de 20 puntos seguidos que el BJC logró en el segundo cuarto, demostrando su dominio en la cancha. {V31} y {V4} fueron fundamentales en este período, mostrando su habilidad para anotar desde cualquier posición. {V31} anotó 40 puntos en total, mientras que {V4} contribuyó con 20 puntos, ambos destacándose con triples en diferentes cuartos del partido.\n\nAdemás de {V31} y {V4}, {V15} también tuvo una actuación destacada con 8 puntos, demostrando la profundidad y el talento del equipo. A lo largo del partido, el BJC mantuvo su ritmo y aumentó su ventaja, llegando a tener una diferencia máxima de 51 puntos. Al final del partido, el resultado fue de 78-31 a favor del BJC, reflejando su superioridad en la cancha.\n\nEl CD Lourdes Verde, por su parte, tuvo dificultades para contrarrestar el ataque del BJC, con {L12}, {L15} y {L55} siendo sus máximos anotadores, cada uno con 7 puntos. A pesar de sus esfuerzos, no pudieron cerrar la brecha y el BJC se llevó una victoria contundente. El resultado final de 78-31 resume la dominancia del BJC durante todo el encuentro.",
+ "origen": "ia",
+ "modelo": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "generada": "2026-12-19T14:11:39+00:00"
+}
