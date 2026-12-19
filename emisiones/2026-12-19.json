@@ -1,0 +1,938 @@
+[
+{
+"id": 4171,
+"local": "Club Paisa",
+"visitante": "Perrones Fc",
+"titulo": "Club Paisa vs Perrones Fc. Senior Masculino"
+},
+{
+"id": 4172,
+"local": "Cabrini Veteranos",
+"visitante": "Los Stones",
+"titulo": "Cabrini Veteranos  vs Los Stones. Senior Masculino"
+},
+{
+"id": 4179,
+"local": "Amidecu Gris Inf Ceb",
+"visitante": "Cd Lourdes Voley",
+"titulo": "Amidecu Gris Inf Ceb vs Cd Lourdes Voley. Infantil Femenino"
+},
+{
+"id": 4180,
+"local": "Gsd Moratalaz",
+"visitante": "Stella Maris A",
+"titulo": "Gsd Moratalaz vs Stella Maris A. Alevin Mixto"
+},
+{
+"id": 4181,
+"local": "Gsd Vallecas A",
+"visitante": "Trilema Safa",
+"titulo": "Gsd Vallecas A vs Trilema Safa. Alevin Mixto"
+},
+{
+"id": 4182,
+"local": "Cossio A",
+"visitante": "Cbc Basket",
+"titulo": "Cossio A vs Cbc Basket. Alevin Mixto"
+},
+{
+"id": 4183,
+"local": "Pumas Reina Victoria Empd",
+"visitante": "Baloncesto Paracuellos Blanco",
+"titulo": "Pumas Reina Victoria Empd vs Baloncesto Paracuellos Blanco. Benjamin Mixto"
+},
+{
+"id": 4185,
+"local": "Cd Portugal",
+"visitante": "Asm Lancers",
+"titulo": "Cd Portugal vs Asm Lancers. Cadete Masculino"
+},
+{
+"id": 4186,
+"local": "Cd Escolapias Carabanchel",
+"visitante": "Ng Madrid",
+"titulo": "Cd Escolapias Carabanchel vs Ng Madrid. Juvenil Femenino"
+},
+{
+"id": 4187,
+"local": "Fundación Balia",
+"visitante": "Aldeafuente",
+"titulo": "Fundación Balia vs Aldeafuente. Juvenil Femenino"
+},
+{
+"id": 4189,
+"local": "Amidecu Ale",
+"visitante": "Afa J.Costa",
+"titulo": "Amidecu Ale vs Afa J.Costa. Alevin Mixto"
+},
+{
+"id": 4190,
+"local": "Scf",
+"visitante": "Cd Norte",
+"titulo": "Scf vs Cd Norte. Infantil Masculino"
+},
+{
+"id": 4191,
+"local": "Ies Jaime Vera",
+"visitante": "Ceip Ignacio Zuloaga",
+"titulo": "Ies Jaime Vera vs Ceip Ignacio Zuloaga. Infantil Masculino"
+},
+{
+"id": 4192,
+"local": "C.B. Pizarro Depencare Campus Ávila",
+"visitante": "Colegio Tres Olivos C",
+"titulo": "C.B. Pizarro Depencare Campus Ávila vs Colegio Tres Olivos C. Benjamin Mixto"
+},
+{
+"id": 4198,
+"local": "Revolution Negro",
+"visitante": "C.B Navalcarnero",
+"titulo": "Revolution Negro vs C.B Navalcarnero. Alevin Mixto"
+},
+{
+"id": 4199,
+"local": "Cadete Ies Las Musas",
+"visitante": "Cadete Rosa",
+"titulo": "Cadete Ies Las Musas vs Cadete Rosa. Cadete Femenino"
+},
+{
+"id": 4200,
+"local": "Fuentelarreyna",
+"visitante": "Salesianos Estrecho",
+"titulo": "Fuentelarreyna vs Salesianos Estrecho. Juvenil Masculino"
+},
+{
+"id": 4201,
+"local": "Voleibol Hispano Usera",
+"visitante": "Arcángel Internacional School",
+"titulo": "Voleibol Hispano Usera vs Arcángel Internacional School. Juvenil Femenino"
+},
+{
+"id": 4202,
+"local": "Stella Maris",
+"visitante": "A. D. Nueva Castilla",
+"titulo": "Stella Maris vs A. D. Nueva Castilla. Infantil Masculino"
+},
+{
+"id": 4203,
+"local": "Vp Madrid Amarillo",
+"visitante": "Vp Madrid Blanco",
+"titulo": "Vp Madrid Amarillo vs Vp Madrid Blanco. Cadete Femenino"
+},
+{
+"id": 4204,
+"local": "Av Pradera",
+"visitante": "Plata Y Castañar",
+"titulo": "Av Pradera vs Plata Y Castañar. Infantil Masculino"
+},
+{
+"id": 4206,
+"local": "Canillejas Vipers",
+"visitante": "Lobsters",
+"titulo": "Canillejas Vipers vs Lobsters. Senior Masculino"
+},
+{
+"id": 4211,
+"local": "Ceip Portugal",
+"visitante": "Lourdes Fuhem",
+"titulo": "Ceip Portugal vs Lourdes Fuhem. Benjamin Mixto"
+},
+{
+"id": 4213,
+"local": "Cdm Barajas- Alameda De Osuna",
+"visitante": "A.D. San Pascual Montpellier Negro",
+"titulo": "Cdm Barajas- Alameda De Osuna vs A.D. San Pascual Montpellier Negro. Alevin Mixto"
+},
+{
+"id": 4215,
+"local": "Ies Principe Felipe M.N",
+"visitante": "Nuestra Señora De La Vega",
+"titulo": "Ies Principe Felipe M.N vs Nuestra Señora De La Vega. Infantil Masculino"
+},
+{
+"id": 4216,
+"local": "Ceipso Jose De Echegaray Vpm",
+"visitante": "Cd Unión Vb Infantil Blanco",
+"titulo": "Ceipso Jose De Echegaray Vpm vs Cd Unión Vb Infantil Blanco. Infantil Femenino"
+},
+{
+"id": 4217,
+"local": "Manzanares Naranja",
+"visitante": "Ng Madrid",
+"titulo": "Manzanares Naranja vs Ng Madrid. Infantil Femenino"
+},
+{
+"id": 4218,
+"local": "Agrupacion Escolar Europa",
+"visitante": "Cd Mater Purissima",
+"titulo": "Agrupacion Escolar Europa vs Cd Mater Purissima. Benjamin Mixto"
+},
+{
+"id": 4219,
+"local": "Entrebasket Palomeras Bajas",
+"visitante": "Cde Baloncesto Dos Más Uno",
+"titulo": "Entrebasket Palomeras Bajas vs Cde Baloncesto Dos Más Uno. Cadete Masculino"
+},
+{
+"id": 4220,
+"local": "King'S College",
+"visitante": "Aldovea",
+"titulo": "King'S College vs Aldovea. Cadete Masculino"
+},
+{
+"id": 4221,
+"local": "Stella Maris",
+"visitante": "Ad Perales Cadete Verde",
+"titulo": "Stella Maris vs Ad Perales Cadete Verde. Cadete Femenino"
+},
+{
+"id": 4228,
+"local": "Escuela Baloncesto Barrio Del Pilar",
+"visitante": "Educa&Play",
+"titulo": "Escuela Baloncesto Barrio Del Pilar vs Educa&Play. Cadete Femenino"
+},
+{
+"id": 4229,
+"local": "Rc Santa Isabel",
+"visitante": "Club Aguirre",
+"titulo": "Rc Santa Isabel vs Club Aguirre. Infantil Masculino"
+},
+{
+"id": 4230,
+"local": "Club Voleibol Alcobendas",
+"visitante": "Cd Newman A",
+"titulo": "Club Voleibol Alcobendas vs Cd Newman A. Infantil Femenino"
+},
+{
+"id": 4231,
+"local": "Santa Rita",
+"visitante": "Voleibol Usera",
+"titulo": "Santa Rita vs Voleibol Usera. Infantil Femenino"
+},
+{
+"id": 4232,
+"local": "Cde Vicálvaro Baloncesto",
+"visitante": "Senara",
+"titulo": "Cde Vicálvaro Baloncesto vs Senara. Cadete Femenino"
+},
+{
+"id": 4234,
+"local": "Gsd Las Suertes Koalas",
+"visitante": "A.D. Nueva Castilla \"A\"",
+"titulo": "Gsd Las Suertes Koalas vs A.D. Nueva Castilla \"A\". Alevin Mixto"
+},
+{
+"id": 4238,
+"local": "Torrezno Raptors",
+"visitante": "Rebolledo",
+"titulo": "Torrezno Raptors vs Rebolledo. Senior Masculino"
+},
+{
+"id": 4239,
+"local": "Adc San Fermin Rojo",
+"visitante": "Abaco Voleybol Cadete C",
+"titulo": "Adc San Fermin Rojo vs Abaco Voleybol Cadete C. Cadete Femenino"
+},
+{
+"id": 4240,
+"local": "Salesianos Estrecho",
+"visitante": "Cadete Cd Las Tablas",
+"titulo": "Salesianos Estrecho vs Cadete Cd Las Tablas. Cadete Masculino"
+},
+{
+"id": 4242,
+"local": "Ha Basket",
+"visitante": "Ha Basket Sesi",
+"titulo": "Ha Basket vs Ha Basket Sesi. Alevin Mixto"
+},
+{
+"id": 4243,
+"local": "Cd Oroquieta Espinillo Negro",
+"visitante": "C.B. Navalcarnero",
+"titulo": "Cd Oroquieta Espinillo Negro vs C.B. Navalcarnero. Infantil Masculino"
+},
+{
+"id": 4244,
+"local": "Las Rosas Granate",
+"visitante": "Vp Madrid Negro",
+"titulo": "Las Rosas Granate vs Vp Madrid Negro. Juvenil Femenino"
+},
+{
+"id": 4246,
+"local": "Esclavas Chamberí",
+"visitante": "Carmelo Teresiano Oba",
+"titulo": "Esclavas Chamberí vs Carmelo Teresiano Oba. Alevin Mixto"
+},
+{
+"id": 4247,
+"local": "Cd Mater Purissima",
+"visitante": "Av Comillas Fs",
+"titulo": "Cd Mater Purissima vs Av Comillas Fs. Infantil Masculino"
+},
+{
+"id": 4248,
+"local": "Club Aguirre B",
+"visitante": "Sek",
+"titulo": "Club Aguirre B vs Sek. Infantil Femenino"
+},
+{
+"id": 4249,
+"local": "Cd Oroquieta Espinillo Rojo",
+"visitante": "Brewster Bobcats",
+"titulo": "Cd Oroquieta Espinillo Rojo vs Brewster Bobcats. Infantil Masculino"
+},
+{
+"id": 4252,
+"local": "Ha Basket Bb",
+"visitante": "Arganzuela Centro 2014",
+"titulo": "Ha Basket Bb vs Arganzuela Centro 2014. Infantil Masculino"
+},
+{
+"id": 4253,
+"local": "Fundación Balia",
+"visitante": "Bjc",
+"titulo": "Fundación Balia vs Bjc. Infantil Femenino"
+},
+{
+"id": 4255,
+"local": "Iesado",
+"visitante": "Cdv Vallecas",
+"titulo": "Iesado vs Cdv Vallecas. Cadete Femenino"
+},
+{
+"id": 4256,
+"local": "Revolution",
+"visitante": "Boadilla Monsters",
+"titulo": "Revolution vs Boadilla Monsters. Alevin Mixto"
+},
+{
+"id": 4258,
+"local": "Fundación Balia",
+"visitante": "Liga Dominicana De Madrid",
+"titulo": "Fundación Balia vs Liga Dominicana De Madrid. Juvenil Masculino"
+},
+{
+"id": 4259,
+"local": "Sjp",
+"visitante": "Valdeluz",
+"titulo": "Sjp vs Valdeluz. Cadete Masculino"
+},
+{
+"id": 4260,
+"local": "Escuela C.B. Moratalaz",
+"visitante": "Bulldogs Basketball",
+"titulo": "Escuela C.B. Moratalaz vs Bulldogs Basketball. Cadete Femenino"
+},
+{
+"id": 4263,
+"local": "Fuhem Montserrat B",
+"visitante": "Blanca De Castilla",
+"titulo": "Fuhem Montserrat B vs Blanca De Castilla. Benjamin Mixto"
+},
+{
+"id": 4264,
+"local": "La Merced",
+"visitante": "101 Aerotransformada (Baloncesto)",
+"titulo": "La Merced vs 101 Aerotransformada (Baloncesto). Senior Masculino"
+},
+{
+"id": 4265,
+"local": "Gooners Fc",
+"visitante": "Racing Eva Perón",
+"titulo": "Gooners Fc vs Racing Eva Perón. Senior Masculino"
+},
+{
+"id": 4269,
+"local": "Beer Mambas",
+"visitante": "Pachangas Cb",
+"titulo": "Beer Mambas vs Pachangas Cb. Senior Masculino"
+},
+{
+"id": 4270,
+"local": "Gsd Las Artes",
+"visitante": "Club Voleibol Valdemoro Omega",
+"titulo": "Gsd Las Artes vs Club Voleibol Valdemoro Omega. Cadete Femenino"
+},
+{
+"id": 4272,
+"local": "Club Aguirre A",
+"visitante": "Sta.Maria Del Bosque Mxt",
+"titulo": "Club Aguirre A vs Sta.Maria Del Bosque Mxt. Infantil Femenino"
+},
+{
+"id": 4273,
+"local": "Ha Basket C",
+"visitante": "Retamar",
+"titulo": "Ha Basket C vs Retamar. Infantil Masculino"
+},
+{
+"id": 4274,
+"local": "Colegio Tres Olivos A",
+"visitante": "Efbm Fernando Martín A",
+"titulo": "Colegio Tres Olivos A vs Efbm Fernando Martín A. Alevin Mixto"
+},
+{
+"id": 4277,
+"local": "Cd Fátima",
+"visitante": "Cd Inter Promesas",
+"titulo": "Cd Fátima vs Cd Inter Promesas. Alevin Mixto"
+},
+{
+"id": 4278,
+"local": "Stars Sport Madrid",
+"visitante": "Manzanares Fundi",
+"titulo": "Stars Sport Madrid vs Manzanares Fundi. Infantil Femenino"
+},
+{
+"id": 4279,
+"local": "Velilla",
+"visitante": "Una De Aki Y Una De Alla",
+"titulo": "Velilla vs Una De Aki Y Una De Alla. Senior Femenino"
+},
+{
+"id": 4280,
+"local": "L.A. Prospe",
+"visitante": "Airball",
+"titulo": "L.A. Prospe vs Airball. Senior Masculino"
+},
+{
+"id": 4282,
+"local": "Cv Getafe Morado",
+"visitante": "Ad Perales Alevin Negro",
+"titulo": "Cv Getafe Morado vs Ad Perales Alevin Negro. Alevin Mixto"
+},
+{
+"id": 4283,
+"local": "Club Deportivo Nsa",
+"visitante": "Cd Oroquieta Espinillo",
+"titulo": "Club Deportivo Nsa vs Cd Oroquieta Espinillo. Alevin Mixto"
+},
+{
+"id": 4284,
+"local": "Bar A La Porra - Al-Ithas",
+"visitante": "Tituh Team",
+"titulo": "Bar A La Porra - Al-Ithas vs Tituh Team. Senior Masculino"
+},
+{
+"id": 4285,
+"local": "Drink Team",
+"visitante": "Sureste Warriors",
+"titulo": "Drink Team vs Sureste Warriors. Senior Masculino"
+},
+{
+"id": 4286,
+"local": "Colegio Bristol 1",
+"visitante": "Cd Newman B",
+"titulo": "Colegio Bristol 1 vs Cd Newman B. Cadete Femenino"
+},
+{
+"id": 4287,
+"local": "Bdeboxer",
+"visitante": "Real Mlc Fs",
+"titulo": "Bdeboxer vs Real Mlc Fs. Senior Masculino"
+},
+{
+"id": 4288,
+"local": "Impasible",
+"visitante": "Cb Morata",
+"titulo": "Impasible vs Cb Morata. Senior Masculino"
+},
+{
+"id": 4291,
+"local": "Maristas Chamberí",
+"visitante": "Stella Maris",
+"titulo": "Maristas Chamberí vs Stella Maris. Infantil Masculino"
+},
+{
+"id": 4293,
+"local": "Cortes De Cádiz 5º",
+"visitante": "Movistar Estudiantes Sta Mª Hispanidad",
+"titulo": "Cortes De Cádiz 5º vs Movistar Estudiantes Sta Mª Hispanidad. Alevin Mixto"
+},
+{
+"id": 4295,
+"local": "Efbm Fernando Martín B",
+"visitante": "C.B. Pizarro Campus Ávila",
+"titulo": "Efbm Fernando Martín B vs C.B. Pizarro Campus Ávila. Juvenil Masculino"
+},
+{
+"id": 4296,
+"local": "Madrid Villa De Vallecas Amarillo",
+"visitante": "Madrid Villa De Vallecas Azul",
+"titulo": "Madrid Villa De Vallecas Amarillo vs Madrid Villa De Vallecas Azul. Infantil Femenino"
+},
+{
+"id": 4297,
+"local": "Greenwich Femenino",
+"visitante": "Halcones Amarillo",
+"titulo": "Greenwich Femenino vs Halcones Amarillo. Benjamin Mixto"
+},
+{
+"id": 4298,
+"local": "Los Arcos Fs",
+"visitante": "New Team C.F.",
+"titulo": "Los Arcos Fs vs New Team C.F.. Senior Masculino"
+},
+{
+"id": 4299,
+"local": "Greenwich",
+"visitante": "A.D. San Pascual Montpellier Blanco",
+"titulo": "Greenwich vs A.D. San Pascual Montpellier Blanco. Alevin Mixto"
+},
+{
+"id": 4300,
+"local": "Ceip Jaime Vera",
+"visitante": "Nuestra Señora De La Vega",
+"titulo": "Ceip Jaime Vera vs Nuestra Señora De La Vega. Alevin Mixto"
+},
+{
+"id": 4301,
+"local": "Cde Vicálvaro Baloncesto Verde",
+"visitante": "Cde Valdesanfer",
+"titulo": "Cde Vicálvaro Baloncesto Verde vs Cde Valdesanfer. Infantil Femenino"
+},
+{
+"id": 4302,
+"local": "Santisimo Sacramento",
+"visitante": "Valverde",
+"titulo": "Santisimo Sacramento vs Valverde. Cadete Femenino"
+},
+{
+"id": 4303,
+"local": "Chv1995 San Blas",
+"visitante": "Plaza Castilla",
+"titulo": "Chv1995 San Blas  vs Plaza Castilla . Cadete Femenino"
+},
+{
+"id": 4304,
+"local": "Maristas Chamberí",
+"visitante": "Club Deportivo Las Tablas Elemental",
+"titulo": "Maristas Chamberí  vs Club Deportivo Las Tablas Elemental. Cadete Masculino"
+},
+{
+"id": 4305,
+"local": "Los Tilos",
+"visitante": "Cd Union Vb Cadete Blanco",
+"titulo": "Los Tilos vs Cd Union Vb Cadete Blanco. Cadete Femenino"
+},
+{
+"id": 4306,
+"local": "Ies Larra 2",
+"visitante": "Scuola Soi",
+"titulo": "Ies Larra 2 vs Scuola Soi. Infantil Femenino"
+},
+{
+"id": 4307,
+"local": "Brewster Bobcats",
+"visitante": "Revolution Aluche",
+"titulo": "Brewster Bobcats vs Revolution Aluche. Cadete Masculino"
+},
+{
+"id": 4312,
+"local": "Baloncesto Paracuellos Azul",
+"visitante": "Pumas Reina Victoria Empd",
+"titulo": "Baloncesto Paracuellos Azul vs Pumas Reina Victoria Empd. Alevin Mixto"
+},
+{
+"id": 4313,
+"local": "Colegio Mirasierra",
+"visitante": "Astrobasket Junior Femenino Valdemoro",
+"titulo": "Colegio Mirasierra vs Astrobasket Junior Femenino Valdemoro. Juvenil Femenino"
+},
+{
+"id": 4314,
+"local": "Fundación Balia",
+"visitante": "Hastings",
+"titulo": "Fundación Balia vs Hastings. Juvenil Masculino"
+},
+{
+"id": 4315,
+"local": "Cd Portugal Verde",
+"visitante": "Bjc A",
+"titulo": "Cd Portugal Verde vs Bjc A. Infantil Masculino"
+},
+{
+"id": 4317,
+"local": "Macbell Arroyobasket",
+"visitante": "Madrid Villa De Vallecas Azul",
+"titulo": "Macbell Arroyobasket vs Madrid Villa De Vallecas Azul. Cadete Femenino"
+},
+{
+"id": 4318,
+"local": "Obispo Perelló",
+"visitante": "Stella Maris",
+"titulo": "Obispo Perelló vs Stella Maris. Cadete Masculino"
+},
+{
+"id": 4319,
+"local": "Baloncesto Providencia",
+"visitante": "Afa J.Costa",
+"titulo": "Baloncesto Providencia vs Afa J.Costa. Benjamin Mixto"
+},
+{
+"id": 4320,
+"local": "Club Deportivo Villaamil B",
+"visitante": "Dehesa De La Villa",
+"titulo": "Club Deportivo Villaamil B vs Dehesa De La Villa. Benjamin Mixto"
+},
+{
+"id": 4321,
+"local": "Celta De Virgos",
+"visitante": "Inazuma Murcia F.C.",
+"titulo": "Celta De Virgos vs Inazuma Murcia F.C.. Senior Masculino"
+},
+{
+"id": 4322,
+"local": "Blanca De Castilla",
+"visitante": "Salesianos Estrecho",
+"titulo": "Blanca De Castilla vs Salesianos Estrecho. Alevin Mixto"
+},
+{
+"id": 4323,
+"local": "Beata María Ana De Jesús",
+"visitante": "F.C. Blatska",
+"titulo": "Beata María Ana De Jesús vs F.C. Blatska. Cadete Masculino"
+},
+{
+"id": 4324,
+"local": "Nª Sra. Delicias",
+"visitante": "J.Cierva Amidecu Inf",
+"titulo": "Nª Sra. Delicias vs J.Cierva Amidecu Inf. Infantil Femenino"
+},
+{
+"id": 4325,
+"local": "Ies Miguel Delibes",
+"visitante": "Las Nieves",
+"titulo": "Ies Miguel Delibes vs Las Nieves. Cadete Femenino"
+},
+{
+"id": 4326,
+"local": "Club Aguirre A",
+"visitante": "Manzanares 2010",
+"titulo": "Club Aguirre A vs Manzanares 2010. Juvenil Femenino"
+},
+{
+"id": 4327,
+"local": "Marcianos Fs",
+"visitante": "Milan Gostino Fc",
+"titulo": "Marcianos Fs vs Milan Gostino Fc. Senior Masculino"
+},
+{
+"id": 4329,
+"local": "Internazionale Fs",
+"visitante": "Rayo Toro Loco",
+"titulo": "Internazionale Fs vs Rayo Toro Loco. Senior Masculino"
+},
+{
+"id": 4331,
+"local": "Rc Santa Isabel A",
+"visitante": "Rc Santa Isabel B",
+"titulo": "Rc Santa Isabel A vs Rc Santa Isabel B. Alevin Mixto"
+},
+{
+"id": 4336,
+"local": "Cuidad De Zaragoza-Alameda De Osuna",
+"visitante": "Margaret Thatcher - Alameda De Osuna",
+"titulo": "Cuidad De Zaragoza-Alameda De Osuna vs Margaret Thatcher - Alameda De Osuna. Alevin Mixto"
+},
+{
+"id": 4337,
+"local": "C.D.E Parqure Pradolongo",
+"visitante": "Adc San Fermin",
+"titulo": "C.D.E Parqure Pradolongo vs Adc San Fermin. Infantil Femenino"
+},
+{
+"id": 4338,
+"local": "Revolution Aluche Blanco",
+"visitante": "Sporting Las Águilas Mercado De Las Águilas",
+"titulo": "Revolution Aluche Blanco vs Sporting Las Águilas Mercado De Las Águilas. Infantil Masculino"
+},
+{
+"id": 4341,
+"local": "Chusma Oldschools",
+"visitante": "Os Coraçaos Da Tutta Frutta",
+"titulo": "Chusma Oldschools vs Os Coraçaos Da Tutta Frutta. Senior Masculino"
+},
+{
+"id": 4346,
+"local": "Ies Carlos Iii",
+"visitante": "C.D.Hispanidad",
+"titulo": "Ies Carlos Iii vs C.D.Hispanidad. Cadete Femenino"
+},
+{
+"id": 4348,
+"local": "Cd Lourdes Verde",
+"visitante": "Av Pradera Tercio Terol",
+"titulo": "Cd Lourdes Verde vs Av Pradera Tercio Terol. Infantil Masculino"
+},
+{
+"id": 4349,
+"local": "Amigos Calabaza",
+"visitante": "Montekon",
+"titulo": "Amigos Calabaza vs Montekon. Senior Masculino"
+},
+{
+"id": 4351,
+"local": "Asunción Rincón",
+"visitante": "Tirso De Molina",
+"titulo": "Asunción Rincón vs Tirso De Molina. Alevin Mixto"
+},
+{
+"id": 4352,
+"local": "Adc San Fermin",
+"visitante": "Voley Perales Cadete Rojo",
+"titulo": "Adc San Fermin vs Voley Perales Cadete Rojo . Cadete Femenino"
+},
+{
+"id": 4353,
+"local": "Chv1995 Arganzuela",
+"visitante": "Abaco",
+"titulo": "Chv1995 Arganzuela vs Abaco. Juvenil Femenino"
+},
+{
+"id": 4354,
+"local": "Gsd Las Suertes",
+"visitante": "Cde Extrasport Moratalaz",
+"titulo": "Gsd Las Suertes vs Cde Extrasport Moratalaz. Infantil Femenino"
+},
+{
+"id": 4356,
+"local": "Hastings",
+"visitante": "Adc San Fermin",
+"titulo": "Hastings vs Adc San Fermin. Cadete Masculino"
+},
+{
+"id": 4359,
+"local": "Adolfo Suarez M.N \"B\"",
+"visitante": "Salesianos Estrecho",
+"titulo": "Adolfo Suarez M.N \"B\" vs Salesianos Estrecho. Alevin Mixto"
+},
+{
+"id": 4361,
+"local": "Escuelas Aguirre 2",
+"visitante": "Ceip San Isidoro",
+"titulo": "Escuelas Aguirre 2 vs Ceip San Isidoro. Alevin Mixto"
+},
+{
+"id": 4362,
+"local": "Gsd Las Suertes",
+"visitante": "Adc San Fermin",
+"titulo": "Gsd Las Suertes vs Adc San Fermin. Infantil Masculino"
+},
+{
+"id": 4363,
+"local": "Ies Larra 1 Mxt",
+"visitante": "Manzanares Azul",
+"titulo": "Ies Larra 1 Mxt vs Manzanares Azul. Infantil Femenino"
+},
+{
+"id": 4365,
+"local": "Cde Vicálvaro Baloncesto",
+"visitante": "Vallekas Basket",
+"titulo": "Cde Vicálvaro Baloncesto vs Vallekas Basket. Cadete Masculino"
+},
+{
+"id": 4366,
+"local": "Comunidad Del Banquillo",
+"visitante": "Guerreros",
+"titulo": "Comunidad Del Banquillo vs Guerreros. Senior Masculino"
+},
+{
+"id": 4368,
+"local": "Y Despues Las Cañas",
+"visitante": "Pradolongo",
+"titulo": "Y Despues Las Cañas vs Pradolongo. Senior Femenino"
+},
+{
+"id": 4370,
+"local": "P Jose Ortega Gasset Empd",
+"visitante": "Pumas Amador De Los Rios Empd",
+"titulo": "P Jose Ortega Gasset Empd vs Pumas Amador De Los Rios Empd. Alevin Mixto"
+},
+{
+"id": 4371,
+"local": "Gsd Valdebebas",
+"visitante": "Cd Newman A",
+"titulo": "Gsd Valdebebas vs Cd Newman A. Cadete Femenino"
+},
+{
+"id": 4372,
+"local": "La Repesca",
+"visitante": "Las Chicas Del Aro",
+"titulo": "La Repesca vs Las Chicas Del Aro. Senior Femenino"
+},
+{
+"id": 4376,
+"local": "Ism",
+"visitante": "A.D Perales Infantil Blanco",
+"titulo": "Ism vs A.D Perales Infantil Blanco. Infantil Femenino"
+},
+{
+"id": 4377,
+"local": "C.D Dinámica Hortaleza",
+"visitante": "Senara",
+"titulo": "C.D Dinámica Hortaleza vs Senara. Juvenil Femenino"
+},
+{
+"id": 4381,
+"local": "Cde Vicálvaro Baloncesto Negro",
+"visitante": "Senara",
+"titulo": "Cde Vicálvaro Baloncesto Negro vs Senara. Infantil Femenino"
+},
+{
+"id": 4382,
+"local": "Greenwich",
+"visitante": "Halcones Negro",
+"titulo": "Greenwich vs Halcones Negro. Benjamin Mixto"
+},
+{
+"id": 4383,
+"local": "Ceip Blas De Lezo",
+"visitante": "Cd Norte",
+"titulo": "Ceip Blas De Lezo vs Cd Norte. Alevin Mixto"
+},
+{
+"id": 4384,
+"local": "Ies Celestino Mutis",
+"visitante": "Retamar",
+"titulo": "Ies Celestino Mutis vs Retamar. Cadete Masculino"
+},
+{
+"id": 4385,
+"local": "Educa&Play",
+"visitante": "Manzanares Blanco",
+"titulo": "Educa&Play vs Manzanares Blanco. Juvenil Femenino"
+},
+{
+"id": 4386,
+"local": "Cb Santa Gema",
+"visitante": "Distrito Carabanchel Lope De Vega",
+"titulo": "Cb Santa Gema vs Distrito Carabanchel Lope De Vega. Prebenjamin Mixto"
+},
+{
+"id": 4388,
+"local": "Ceip Jaime Vera",
+"visitante": "Bosque Tutribu",
+"titulo": "Ceip Jaime Vera vs Bosque Tutribu. Benjamin Mixto"
+},
+{
+"id": 4389,
+"local": "Revolution Blanco",
+"visitante": "San Juan Garcia",
+"titulo": "Revolution Blanco vs San Juan Garcia. Alevin Mixto"
+},
+{
+"id": 4390,
+"local": "Chamartín Vergara A",
+"visitante": "E. D. Manila Estrellas",
+"titulo": "Chamartín Vergara A vs E. D. Manila Estrellas. Infantil Masculino"
+},
+{
+"id": 4391,
+"local": "Cd Unión Vb Infantil Azul",
+"visitante": "Vp Madrid",
+"titulo": "Cd Unión Vb Infantil Azul vs Vp Madrid. Infantil Femenino"
+},
+{
+"id": 4392,
+"local": "Fundación Balia",
+"visitante": "Amidecu Cad Masc",
+"titulo": "Fundación Balia vs Amidecu Cad Masc. Cadete Masculino"
+},
+{
+"id": 4393,
+"local": "Te Rento Raptors",
+"visitante": "Prusia",
+"titulo": "Te Rento Raptors vs Prusia. Senior Masculino"
+},
+{
+"id": 4397,
+"local": "Cueva C.F.",
+"visitante": "Mambo Tigers Fc",
+"titulo": "Cueva C.F. vs Mambo Tigers Fc. Senior Masculino"
+},
+{
+"id": 4398,
+"local": "Baloncesto Dos Mas Uno",
+"visitante": "Cocretas",
+"titulo": "Baloncesto Dos Mas Uno vs Cocretas. Senior Masculino"
+},
+{
+"id": 4400,
+"local": "Bamiguetes",
+"visitante": "Park Aveniu",
+"titulo": "Bamiguetes vs Park Aveniu. Senior Masculino"
+},
+{
+"id": 4401,
+"local": "Orvalle",
+"visitante": "Movistar Estudiantes Blanca Fernandez Ochoa",
+"titulo": "Orvalle vs Movistar Estudiantes Blanca Fernandez Ochoa. Infantil Femenino"
+},
+{
+"id": 4402,
+"local": "Las Rosas Blanco",
+"visitante": "Cd Caldeiro",
+"titulo": "Las Rosas Blanco vs Cd Caldeiro. Juvenil Femenino"
+},
+{
+"id": 4404,
+"local": "Cervantes-Kaotikas",
+"visitante": "Mahouníficas",
+"titulo": "Cervantes-Kaotikas vs Mahouníficas. Senior Femenino"
+},
+{
+"id": 4406,
+"local": "Peluditas Sl",
+"visitante": "Sainz De Vicuña",
+"titulo": "Peluditas Sl vs Sainz De Vicuña. Senior Femenino"
+},
+{
+"id": 4407,
+"local": "Alfombras Fernandez",
+"visitante": "C.D. Cdt",
+"titulo": "Alfombras Fernandez vs C.D. Cdt. Senior Masculino"
+},
+{
+"id": 4409,
+"local": "Cdv Vallecas",
+"visitante": "Cd Newman B",
+"titulo": "Cdv Vallecas vs Cd Newman B. Juvenil Femenino"
+},
+{
+"id": 4414,
+"local": "Efbm Fernando Martin A",
+"visitante": "Club Deportivo Las Tablas",
+"titulo": "Efbm Fernando Martin A vs Club Deportivo Las Tablas. Juvenil Masculino"
+},
+{
+"id": 4415,
+"local": "Baloncesto Sin Fronteras Olds",
+"visitante": "Buenas Tardes",
+"titulo": "Baloncesto Sin Fronteras Olds vs Buenas Tardes. Senior Masculino"
+},
+{
+"id": 4416,
+"local": "Futsala Villaverde",
+"visitante": "Plata Y Castañar",
+"titulo": "Futsala Villaverde vs Plata Y Castañar. Benjamin Mixto"
+},
+{
+"id": 4417,
+"local": "Chamartín Vergara B",
+"visitante": "Ef Cha A",
+"titulo": "Chamartín Vergara B vs Ef Cha A. Infantil Masculino"
+},
+{
+"id": 4418,
+"local": "Cv Getafe Naranja",
+"visitante": "Arcangel A",
+"titulo": "Cv Getafe Naranja vs Arcangel A. Alevin Mixto"
+},
+{
+"id": 4419,
+"local": "Cdbsmv Amarillo",
+"visitante": "Baloncesto Paracuellos Blanco",
+"titulo": "Cdbsmv Amarillo vs Baloncesto Paracuellos Blanco. Alevin Mixto"
+}
+]
