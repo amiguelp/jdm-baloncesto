@@ -1,0 +1,554 @@
+[
+{
+"id": 4173,
+"local": "Sin Cambios",
+"visitante": "Tajadas",
+"titulo": "Sin Cambios vs Tajadas. Senior Femenino"
+},
+{
+"id": 4174,
+"local": "Adc San Fermin",
+"visitante": "Starsvolleyball A",
+"titulo": "Adc San Fermin vs Starsvolleyball A. Senior Mixto"
+},
+{
+"id": 4175,
+"local": "Club Voleibol San Agustín Del Guadalix",
+"visitante": "Cv Leganés B",
+"titulo": "Club Voleibol San Agustín Del Guadalix vs Cv Leganés B. Senior Mixto"
+},
+{
+"id": 4176,
+"local": "Arabescos",
+"visitante": "Guisuppis",
+"titulo": "Arabescos vs Guisuppis. Senior Masculino"
+},
+{
+"id": 4177,
+"local": "Masaje Arisco",
+"visitante": "Denver Pakets",
+"titulo": "Masaje Arisco vs Denver Pakets. Senior Masculino"
+},
+{
+"id": 4178,
+"local": "Club Volibol Fuente El Saz",
+"visitante": "Cv Ciempozuelos",
+"titulo": "Club Volibol Fuente El Saz vs Cv Ciempozuelos. Senior Mixto"
+},
+{
+"id": 4184,
+"local": "C.D.E Parque Pradolongo",
+"visitante": "Abaco Cadete A",
+"titulo": "C.D.E Parque Pradolongo vs Abaco Cadete A. Cadete Femenino"
+},
+{
+"id": 4188,
+"local": "Cde Amet",
+"visitante": "Escuela Deportiva Hcb",
+"titulo": "Cde Amet vs Escuela Deportiva Hcb. Senior Mixto"
+},
+{
+"id": 4193,
+"local": "C.B Entrevías",
+"visitante": "Doce Monos",
+"titulo": "C.B Entrevías vs Doce Monos. Senior Masculino"
+},
+{
+"id": 4194,
+"local": "Agz Liolio",
+"visitante": "Gmadrid Magno_3",
+"titulo": "Agz Liolio vs Gmadrid Magno_3. Senior Masculino"
+},
+{
+"id": 4195,
+"local": "C.B. Rejamados",
+"visitante": "Mahouvelous",
+"titulo": "C.B. Rejamados vs Mahouvelous. Senior Masculino"
+},
+{
+"id": 4196,
+"local": "Booyah Basket",
+"visitante": "Los Kikis",
+"titulo": "Booyah Basket vs Los Kikis. Senior Masculino"
+},
+{
+"id": 4197,
+"local": "Utah Jizz",
+"visitante": "Assasins Kroketas",
+"titulo": "Utah Jizz vs Assasins Kroketas. Senior Masculino"
+},
+{
+"id": 4205,
+"local": "Contigo Peru Voleibol",
+"visitante": "Guerreras",
+"titulo": "Contigo Peru Voleibol vs Guerreras. Senior Femenino"
+},
+{
+"id": 4207,
+"local": "Recreativo De Juerga De Ibiza",
+"visitante": "Villaverde Fc",
+"titulo": "Recreativo De Juerga De Ibiza  vs Villaverde Fc. Senior Femenino"
+},
+{
+"id": 4208,
+"local": "Fecha Libre",
+"visitante": "Los Isotopos",
+"titulo": "Fecha Libre vs Los Isotopos. Senior Masculino"
+},
+{
+"id": 4209,
+"local": "Xymaho Fc",
+"visitante": "Parmu Fc",
+"titulo": "Xymaho Fc vs Parmu Fc. Senior Masculino"
+},
+{
+"id": 4210,
+"local": "Batacazo",
+"visitante": "Maneke Nekos",
+"titulo": "Batacazo vs Maneke Nekos. Senior Masculino"
+},
+{
+"id": 4214,
+"local": "Último Tercio",
+"visitante": "Distrito Carabanchel",
+"titulo": "Último Tercio vs Distrito Carabanchel. Senior Femenino"
+},
+{
+"id": 4222,
+"local": "Santo Domingo",
+"visitante": "Peaky Blinders",
+"titulo": "Santo Domingo vs Peaky Blinders. Senior Masculino"
+},
+{
+"id": 4223,
+"local": "Desportivo Da Pena",
+"visitante": "Cooperativa Los Leones",
+"titulo": "Desportivo Da Pena vs Cooperativa Los Leones. Senior Masculino"
+},
+{
+"id": 4224,
+"local": "Bromas Teton",
+"visitante": "Gmadrid Marsha",
+"titulo": "Bromas Teton vs Gmadrid Marsha. Senior Masculino"
+},
+{
+"id": 4225,
+"local": "Sih",
+"visitante": "La Familia Monster",
+"titulo": "Sih vs La Familia Monster. Senior Masculino"
+},
+{
+"id": 4226,
+"local": "Cde Voleibol Hispano Usera",
+"visitante": "Santa Rita",
+"titulo": "Cde Voleibol Hispano Usera  vs Santa Rita . Cadete Femenino"
+},
+{
+"id": 4227,
+"local": "Los Otxoa",
+"visitante": "Gms Lse",
+"titulo": "Los Otxoa vs Gms Lse. Senior Mixto"
+},
+{
+"id": 4233,
+"local": "Sin Compromiso Actium",
+"visitante": "Modri Basket",
+"titulo": "Sin Compromiso Actium vs Modri Basket. Senior Masculino"
+},
+{
+"id": 4235,
+"local": "Dallas Mahouvericks",
+"visitante": "Warriors Del Pilar. C.B.F.",
+"titulo": "Dallas Mahouvericks vs Warriors Del Pilar. C.B.F.. Senior Masculino"
+},
+{
+"id": 4236,
+"local": "Adc San Fermin",
+"visitante": "Grupo Kassandra",
+"titulo": "Adc San Fermin vs Grupo Kassandra . Senior Femenino"
+},
+{
+"id": 4237,
+"local": "Árbol De Bodoque Fc",
+"visitante": "Pink Panters",
+"titulo": "Árbol De Bodoque Fc vs Pink Panters . Senior Masculino"
+},
+{
+"id": 4241,
+"local": "Vp Madrid Negro",
+"visitante": "Redecillas",
+"titulo": "Vp Madrid Negro vs Redecillas. Senior Femenino"
+},
+{
+"id": 4245,
+"local": "Basket Botellin",
+"visitante": "Insanos Desatados",
+"titulo": "Basket Botellin vs Insanos Desatados. Senior Masculino"
+},
+{
+"id": 4250,
+"local": "Cv Leganés A",
+"visitante": "C.D.E. Valderas. Doc",
+"titulo": "Cv Leganés A vs C.D.E. Valderas. Doc. Senior Mixto"
+},
+{
+"id": 4251,
+"local": "A2T-Segundo Tiempo",
+"visitante": "Cde Sevilla La Nueva Sport",
+"titulo": "A2T-Segundo Tiempo vs Cde Sevilla La Nueva Sport. Senior Femenino"
+},
+{
+"id": 4254,
+"local": "Rex Eterna",
+"visitante": "Tumanjaru",
+"titulo": "Rex Eterna vs Tumanjaru. Senior Masculino"
+},
+{
+"id": 4257,
+"local": "Los Tilos",
+"visitante": "Abaco Voleibol",
+"titulo": "Los Tilos vs Abaco Voleibol. Infantil Femenino"
+},
+{
+"id": 4261,
+"local": "Amazonas",
+"visitante": "Cde Escolapios Aluche",
+"titulo": "Amazonas vs Cde Escolapios Aluche. Senior Femenino"
+},
+{
+"id": 4262,
+"local": "Slam Drunk",
+"visitante": "C.B Claret Madrid",
+"titulo": "Slam Drunk vs C.B Claret Madrid. Senior Masculino"
+},
+{
+"id": 4266,
+"local": "Cerveceros  Anónimos",
+"visitante": "Chopitos",
+"titulo": "Cerveceros  Anónimos vs Chopitos. Senior Masculino"
+},
+{
+"id": 4267,
+"local": "Vp Madrid Amarillo",
+"visitante": "Vp Madrid Blanco",
+"titulo": "Vp Madrid Amarillo vs Vp Madrid Blanco. Senior Mixto"
+},
+{
+"id": 4268,
+"local": "Geopardos",
+"visitante": "Ai Tun Tun",
+"titulo": "Geopardos vs Ai Tun Tun. Senior Masculino"
+},
+{
+"id": 4271,
+"local": "Cdcebe",
+"visitante": "Lagerthas",
+"titulo": "Cdcebe vs Lagerthas. Senior Femenino"
+},
+{
+"id": 4275,
+"local": "Arruspuchuchu Fc",
+"visitante": "Willgriggs Fc",
+"titulo": "Arruspuchuchu Fc vs Willgriggs Fc. Senior Masculino"
+},
+{
+"id": 4276,
+"local": "Viñagrande",
+"visitante": "C.F.",
+"titulo": "Viñagrande, C.F. vs Los Tercios Fc. Senior Masculino"
+},
+{
+"id": 4281,
+"local": "Sporting Brugal",
+"visitante": "Macetas Team",
+"titulo": "Sporting Brugal vs Macetas Team. Senior Masculino"
+},
+{
+"id": 4289,
+"local": "Gavilanes Cbc",
+"visitante": "Indalo",
+"titulo": "Gavilanes Cbc vs Indalo. Senior Masculino"
+},
+{
+"id": 4290,
+"local": "Frutti Costa",
+"visitante": "Fusion",
+"titulo": "Frutti Costa vs Fusion. Senior Femenino"
+},
+{
+"id": 4292,
+"local": "Trujo Fc",
+"visitante": "Atlético Cbd",
+"titulo": "Trujo Fc vs Atlético Cbd. Senior Masculino"
+},
+{
+"id": 4294,
+"local": "Hundir La Flota",
+"visitante": "Upink",
+"titulo": "Hundir La Flota vs Upink. Senior Masculino"
+},
+{
+"id": 4308,
+"local": "Barrabás",
+"visitante": "Garrows 36",
+"titulo": "Barrabás vs Garrows 36. Senior Masculino"
+},
+{
+"id": 4309,
+"local": "Club Voleibol Valdemoro Omega",
+"visitante": "Gms Sigma",
+"titulo": "Club Voleibol Valdemoro Omega vs Gms Sigma. Senior Mixto"
+},
+{
+"id": 4310,
+"local": "Pibona De Zagreb",
+"visitante": "Vba",
+"titulo": "Pibona De Zagreb vs Vba. Senior Masculino"
+},
+{
+"id": 4311,
+"local": "Club Futsal Esperanza",
+"visitante": "Malakito De Memphis",
+"titulo": "Club Futsal Esperanza vs Malakito De Memphis. Senior Masculino"
+},
+{
+"id": 4316,
+"local": "Arganblock",
+"visitante": "Multicultural",
+"titulo": "Arganblock vs Multicultural. Senior Mixto"
+},
+{
+"id": 4328,
+"local": "Inter Entrevias Fs",
+"visitante": "Paralimpiakos",
+"titulo": "Inter Entrevias Fs vs Paralimpiakos. Senior Masculino"
+},
+{
+"id": 4330,
+"local": "Los Cansinos",
+"visitante": "Mahouchester City",
+"titulo": "Los Cansinos vs Mahouchester City. Senior Masculino"
+},
+{
+"id": 4332,
+"local": "Villanos De Kastilla",
+"visitante": "Placitas Cb",
+"titulo": "Villanos De Kastilla vs Placitas Cb. Senior Masculino"
+},
+{
+"id": 4333,
+"local": "Maestros Camiseros",
+"visitante": "Panasymankos",
+"titulo": "Maestros Camiseros vs Panasymankos. Senior Masculino"
+},
+{
+"id": 4334,
+"local": "Distrito 22",
+"visitante": "Adc Filipenses",
+"titulo": "Distrito 22 vs Adc Filipenses. Senior Femenino"
+},
+{
+"id": 4335,
+"local": "Puro Teatro",
+"visitante": "Mistery Men",
+"titulo": "Puro Teatro vs Mistery Men. Senior Masculino"
+},
+{
+"id": 4339,
+"local": "Voleibol Hispano Usera",
+"visitante": "Bizcochitos Fc",
+"titulo": "Voleibol Hispano Usera vs Bizcochitos Fc. Senior Mixto"
+},
+{
+"id": 4340,
+"local": "Asuncion",
+"visitante": "Obispo Perelló B",
+"titulo": "Asuncion  vs Obispo Perelló B. Senior Femenino"
+},
+{
+"id": 4342,
+"local": "U.D. Tercio Mahounés",
+"visitante": "Hacienda Fc",
+"titulo": "U.D. Tercio Mahounés vs Hacienda Fc. Senior Masculino"
+},
+{
+"id": 4344,
+"local": "San Jose De Begoña",
+"visitante": "Blanca De Castilla",
+"titulo": "San Jose De Begoña vs Blanca De Castilla. Cadete Masculino"
+},
+{
+"id": 4345,
+"local": "Tropa Goofy",
+"visitante": "Nabstars",
+"titulo": "Tropa Goofy vs Nabstars. Senior Masculino"
+},
+{
+"id": 4347,
+"local": "Club Voleibol Valdemoro Gamma",
+"visitante": "Gms Rho-Xi",
+"titulo": "Club Voleibol Valdemoro Gamma vs Gms Rho-Xi. Senior Mixto"
+},
+{
+"id": 4350,
+"local": "Cd Caldeiro A",
+"visitante": "Defensor Lima",
+"titulo": "Cd Caldeiro A vs Defensor Lima . Senior Femenino"
+},
+{
+"id": 4355,
+"local": "Luis Vives Juvenil",
+"visitante": "Sporting De Saconia",
+"titulo": "Luis Vives Juvenil vs Sporting De Saconia. Juvenil Masculino"
+},
+{
+"id": 4357,
+"local": "Aceinsa",
+"visitante": "Hockey Ávila 2021",
+"titulo": "Aceinsa vs Hockey Ávila 2021. Senior Masculino"
+},
+{
+"id": 4358,
+"local": "Sh-68",
+"visitante": "Rayo Baston F.C.",
+"titulo": "Sh-68 vs Rayo Baston F.C.. Senior Masculino"
+},
+{
+"id": 4360,
+"local": "Amidecu",
+"visitante": "Espartanas",
+"titulo": "Amidecu vs Espartanas. Senior Femenino"
+},
+{
+"id": 4367,
+"local": "Por Los Pelos",
+"visitante": "Colegio Claret",
+"titulo": "Por Los Pelos vs Colegio Claret. Senior Femenino"
+},
+{
+"id": 4369,
+"local": "Cromañones Fc",
+"visitante": "A.C Milan Gostino",
+"titulo": "Cromañones Fc vs A.C Milan Gostino. Senior Masculino"
+},
+{
+"id": 4373,
+"local": "Quisqueya",
+"visitante": "Parque Aluche",
+"titulo": "Quisqueya vs Parque Aluche. Senior Masculino"
+},
+{
+"id": 4375,
+"local": "Rebotadas",
+"visitante": "Kill Puff",
+"titulo": "Rebotadas vs Kill Puff. Senior Femenino"
+},
+{
+"id": 4378,
+"local": "Flakitos Vnz",
+"visitante": "Golfinho Fc",
+"titulo": "Flakitos Vnz vs Golfinho Fc. Senior Masculino"
+},
+{
+"id": 4379,
+"local": "Black Panthers",
+"visitante": "Gms_Zeta",
+"titulo": "Black Panthers vs Gms_Zeta. Senior Mixto"
+},
+{
+"id": 4380,
+"local": "La Banda Del Patio",
+"visitante": "Onda Verde",
+"titulo": "La Banda Del Patio vs Onda Verde. Senior Masculino"
+},
+{
+"id": 4387,
+"local": "Singer Basket",
+"visitante": "Raptors",
+"titulo": "Singer Basket vs Raptors. Senior Masculino"
+},
+{
+"id": 4394,
+"local": "Auropitos Vc",
+"visitante": "Las Faraonas",
+"titulo": "Auropitos Vc vs Las Faraonas. Senior Mixto"
+},
+{
+"id": 4395,
+"local": "Balia Alumni",
+"visitante": "Cb.Sorallas",
+"titulo": "Balia Alumni vs Cb.Sorallas. Senior Femenino"
+},
+{
+"id": 4396,
+"local": "Calentito Pa Casa",
+"visitante": "Cinco Latinos",
+"titulo": "Calentito Pa Casa vs Cinco Latinos. Senior Masculino"
+},
+{
+"id": 4399,
+"local": "Vp Madrid Amarillo",
+"visitante": "M2M Ciudad Getafe",
+"titulo": "Vp Madrid Amarillo  vs M2M Ciudad Getafe. Senior Femenino"
+},
+{
+"id": 4403,
+"local": "Movistar Estudiantes Bfo",
+"visitante": "Efbm Fernando Martín",
+"titulo": "Movistar Estudiantes Bfo vs Efbm Fernando Martín. Cadete Masculino"
+},
+{
+"id": 4405,
+"local": "Cb Chiteros 2.0",
+"visitante": "G.Madrid Paquita",
+"titulo": "Cb Chiteros 2.0 vs G.Madrid Paquita. Senior Masculino"
+},
+{
+"id": 4410,
+"local": "Abuelakers",
+"visitante": "Frikcd",
+"titulo": "Abuelakers vs Frikcd. Senior Masculino"
+},
+{
+"id": 4411,
+"local": "Raptors De La Calle",
+"visitante": "Los Dramones",
+"titulo": "Raptors De La Calle vs Los Dramones. Senior Masculino"
+},
+{
+"id": 4412,
+"local": "Cd Oroquieta Espinillo",
+"visitante": "Novavoltios",
+"titulo": "Cd Oroquieta Espinillo vs Novavoltios. Senior Mixto"
+},
+{
+"id": 4413,
+"local": "Club Deportivo Newman",
+"visitante": "Fresquitas Voley Club",
+"titulo": "Club Deportivo Newman vs Fresquitas Voley Club. Senior Femenino"
+},
+{
+"id": 4420,
+"local": "Obispo Perelló",
+"visitante": "Basketematas",
+"titulo": "Obispo Perelló vs Basketematas. Senior Femenino"
+},
+{
+"id": 4421,
+"local": "Casi 5",
+"visitante": "Salida De Emergencia",
+"titulo": "Casi 5 vs Salida De Emergencia. Senior Femenino"
+},
+{
+"id": 4422,
+"local": "Cds Nuevo Horizonte",
+"visitante": "Macaconas United",
+"titulo": "Cds Nuevo Horizonte vs Macaconas United. Senior Femenino"
+},
+{
+"id": 4423,
+"local": "Cd Caldeiro B",
+"visitante": "Obispo Perelló A",
+"titulo": "Cd Caldeiro B vs Obispo Perelló A. Senior Femenino"
+}
+]
